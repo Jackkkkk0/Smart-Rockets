@@ -8,6 +8,10 @@ Fly a multistage rocket into orbit, meet a station, or land beside a lunar beaco
 
 > **Release status** — The first public beta is in preparation. No public download is available yet. The cover is an illustration. The flight images below are in-game captures.
 
+**Two editions** · Choose DLL-only for stock legs or the full ZIP for Smart Landing Legs. Both use the same autopilot. Keep the pack for saves that depend on it. The second path below applies only to the full edition.
+
+[Support development on Ko-fi](https://ko-fi.com/jack708084) · Smart Rockets is free. Contributions are optional.
+
 ## First flight
 
 1. Back up your saves and blueprints. Use a test world. The declared minimum SFS version is **1.6.00.16**. Install [UITools 1.1.6](https://github.com/cucumber-sp/UITools/releases) separately.
