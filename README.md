@@ -8,6 +8,10 @@ Fly a multistage rocket into orbit, meet a station, or land beside a lunar beaco
 
 > [**Download 0.80 Public Beta**](https://github.com/Jackkkkk0/Smart-Rockets/releases/tag/v0.80.0) · Choose one player ZIP under Assets. The cover is an illustration. The flight images below are in-game captures.
 
+**60 seconds of gameplay** · 0:00 Launch and staging · 0:18 Docking · 0:36 Targeted lunar landing
+
+https://github.com/user-attachments/assets/a48fdc6f-9d4e-44b9-b4e6-031ac94741ca
+
 **Two editions** · Choose DLL-only for stock legs or the full ZIP for Smart Landing Legs. Both use the same autopilot. Keep the pack for saves that depend on it. The second path below applies only to the full edition.
 
 [Support development on Ko-fi](https://ko-fi.com/jack708084) · Smart Rockets is free. Contributions are optional.

@@ -8,6 +8,10 @@
 
 > [**下载 0.80 公开测试版**](https://github.com/Jackkkkk0/Smart-Rockets/releases/tag/v0.80.0) · 在 Assets 中选择一个玩家安装包。封面为宣传插画，下方为游戏实拍。模组面板使用英文。
 
+**60 秒实机演示** · 0:00 发射与分级 · 0:18 自动对接 · 0:36 月面定点降落
+
+https://github.com/user-attachments/assets/a48fdc6f-9d4e-44b9-b4e6-031ac94741ca
+
 **版本选择** · 使用原版着陆腿可选 DLL-only，使用智能着陆腿请选择完整包。两版的自动驾驶 DLL 相同。旧存档若依赖零件包，请保留它。下方第二个安装路径仅适用于完整版。
 
 [在 Ko-fi 支持开发](https://ko-fi.com/jack708084) · 模组免费，赞助自愿。
