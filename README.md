@@ -2,11 +2,11 @@
 
 # Smart Rockets
 
-**0.80.0 · Beta candidate · Windows PC**　[简体中文](README.zh-CN.md) · [Flight tests](#flight-tests) · [Report a problem](Bug-report.md)
+**0.80.0 · Public Beta · Windows PC**　[简体中文](README.zh-CN.md) · [Flight tests](#flight-tests) · [Report a problem](Bug-report.md)
 
 Fly a multistage rocket into orbit, meet a station, or land beside a lunar beacon in **Spaceflight Simulator**. Choose automatic docking or take control for the last 200 metres.
 
-> **Release status** — The first public beta is in preparation. No public download is available yet. The cover is an illustration. The flight images below are in-game captures.
+> [**Download 0.80 Public Beta**](https://github.com/Jackkkkk0/Smart-Rockets/releases/tag/v0.80.0) · Choose one player ZIP under Assets. The cover is an illustration. The flight images below are in-game captures.
 
 **Two editions** · Choose DLL-only for stock legs or the full ZIP for Smart Landing Legs. Both use the same autopilot. Keep the pack for saves that depend on it. The second path below applies only to the full edition.
 

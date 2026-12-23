@@ -2,11 +2,11 @@
 
 # Smart Rockets 智能火箭
 
-**0.80.0 · Windows PC · 公开测试候选版**　[English](README.md) · [问题反馈模板](Bug-report.md)
+**0.80.0 · Windows PC · 公开测试版**　[English](README.md) · [问题反馈模板](Bug-report.md)
 
 为《Spaceflight Simulator》提供自动发射、分级、变轨、交会对接和无大气天体降落。你可以让飞船自动完成对接，也可以在最后约 200 米接管。
 
-> 首次公开测试正在准备中，尚未开放下载。封面为宣传插画，下方为游戏实拍。模组面板使用英文。
+> [**下载 0.80 公开测试版**](https://github.com/Jackkkkk0/Smart-Rockets/releases/tag/v0.80.0) · 在 Assets 中选择一个玩家安装包。封面为宣传插画，下方为游戏实拍。模组面板使用英文。
 
 **版本选择** · 使用原版着陆腿可选 DLL-only，使用智能着陆腿请选择完整包。两版的自动驾驶 DLL 相同。旧存档若依赖零件包，请保留它。下方第二个安装路径仅适用于完整版。
 
